@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore sample bird sightings around Antigonish and keep a local field journal.">
+  <title>BirdTrail | Antigonish birdwatching</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap navbar">
+      <a class="wordmark" href="#home">BirdTrail<span> •</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#explore">Explore</a>
+        <a href="#journal">Journal</a>
+        <a href="#community">Community demo</a>
+      </nav>
+    </div>
+  </header>
+  <main id="home">
+    <section class="wrap hero" aria-labelledby="hero-title">
+      <div>
+        <p class="region">ANTIGONISH, NOVA SCOTIA</p>
+        <h1 id="hero-title">See what’s<br> <em>out there.</em></h1>
+        <p class="intro">Discover birds around Antigonish, plan your next walk, and keep a record of what you spot.</p>
+        <div class="actions"><a class="button" href="#explore">Explore sightings</a><a class="button secondary" href="#journal">Log a sighting</a></div>
+      </div>
+      <div class="landscape" aria-hidden="true">
+        <span class="sun"></span>
+        <span class="hill far"></span><span class="hill near"></span><span class="hill shore"></span>
+        <span class="flight one"></span><span class="flight two"></span><span class="flight three"></span>
+      </div>
+    </section>
+    <section class="wrap section" id="explore" aria-labelledby="explore-title">
+      <div class="section-head">
+        <div><h2 id="explore-title">Explore sightings</h2><p class="muted">Sample reports for planning a birdwatching walk.</p></div>
+        <div class="filters">
+          <label>Search birds<input id="search" type="search" placeholder="e.g. chickadee"></label>
+          <label>Location<select id="location-filter"><option value="">All locations</option></select></label>
+        </div>
+      </div>
+      <p id="result-count" class="muted" role="status"></p>
+      <div id="reports" class="reports"></div>
+    </section>
+    <section class="wrap section journal" id="journal" aria-labelledby="journal-title">
+      <div class="panel">
+        <h2 id="journal-title">Log a sighting</h2>
+        <p class="muted" id="storage-note">Use sample details to try the prototype. Entries stay in this browser.</p>
+        <form id="sighting-form" class="form" aria-describedby="storage-note">
+          <label>Bird species<select id="bird" required><option value="">Choose a bird</option></select></label>
+          <label>Location<select id="location" required><option value="">Choose a location</option></select></label>
+          <label>Date<input id="date" type="date" required></label>
+          <label>Number seen<input id="count" type="number" min="1" max="999" value="1" required></label>
+          <button class="button" type="submit">Save sighting</button>
+        </form>
+        <p id="save-status" role="status"></p>
+      </div>
+      <div class="panel journal-list">
+        <h2>My field journal</h2>
+        <p id="journal-empty" class="muted">Your saved sightings will show here.</p>
+        <ul id="journal-entries"></ul>
+      </div>
+    </section>
+    <section class="wrap section" id="community" aria-labelledby="community-title">
+      <div class="community panel">
+        <h2 id="community-title">What changes as more birders join?</h2>
+        <p>Compare how many recent sightings and locations a birder can see as participation grows. The numbers below use simulated reports.</p>
+        <fieldset>
+          <legend>Active birders in the demo</legend>
+          <label><input type="radio" name="group" value="5" checked> 5 birders</label>
+          <label><input type="radio" name="group" value="20"> 20 birders</label>
+          <label><input type="radio" name="group" value="50"> 50 birders</label>
+        </fieldset>
+        <div id="demo-result" aria-live="polite">
+          <dl class="metrics">
+            <div><dd id="demo-reports">–</dd><dt>Recent sightings</dt></div>
+            <div><dd id="demo-sites">–</dd><dt>Locations reported</dt></div>
+            <div><dd id="demo-birds">–</dd><dt>Species reported</dt></div>
+          </dl>
+          <ul class="coverage" id="demo-coverage" aria-label="Reports by location"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap">BirdTrail · Student prototype · BSAD 281</div></footer>
+  <template id="report-card">
+    <article class="report">
+      <span class="habitat"></span><h3></h3><p class="report-place"></p><p class="report-detail"></p>
+    </article>
+  </template>
+</body>
+</html>
