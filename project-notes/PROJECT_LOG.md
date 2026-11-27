@@ -2,7 +2,7 @@
 
 - Student: AJ Campbell
 - Startup: BirdTrail
-- Live website: [Add the verified GitHub Pages URL]
+- Live website: https://ajcampbelll.github.io/birdtrail/
 
 ## Work sessions
 
@@ -14,6 +14,8 @@
 - AJ chose a bird app and directed that the project use the separate `ajcampbelll` account.
 - ChatGPT built the static site and ran JavaScript checks for species search, location filtering, journal save and removal across reloads, and all three community simulation settings.
 - GitHub was initially connected under a different account. AJ connected the correct GitHub account and verified the new browser session. ChatGPT created the public repository and committed the prototype as `Add BirdTrail prototype and project notes`.
+
+- Publishing and testing: ChatGPT enabled GitHub Pages from the repository's `main` branch. Once it was live, ChatGPT searched for chickadees, applied a second location filter, saved and removed a sample Mallard sighting, and checked report coverage in the 50-birder scenario. These tests ran on the public site.
 
 ### Session — [Actual date] — AJ Campbell
 
