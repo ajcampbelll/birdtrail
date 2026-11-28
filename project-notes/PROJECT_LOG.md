@@ -20,8 +20,8 @@ I put these entries together from the project prompts, testing, and commit histo
 
 - **Goal:** Set up the GitHub repository, publish the app, and check that people could use it.
 - **Key prompt:** “please simply finish this for me following the rubric and tell me if you need anything else”
-- **What worked:** The files and project notes went onto the `main` branch. After publishing, the live site was tested by searching for chickadees, applying a location filter, saving and removing a sample Mallard sighting, and switching to the 50-birder demo.
-- **What broke and how it was fixed:** The repository had the files, but there was no link to use the app yet. GitHub Pages was set to publish from `main` and `/ (root)`. The live URL was verified and added to the log.
+- **What worked:** The files and project notes went onto the main branch. After publishing, the live site was tested by searching for chickadees, applying a location filter, saving and removing a sample Mallard sighting, and switching to the 50-birder demo.
+- **What broke and how it was fixed:** The repository had the files, but there was no link to use the app yet. GitHub Pages was set to publish from main and / (root). The live URL was verified and added to the log.
 - **Committed?** Yes. [Add BirdTrail prototype and project notes](https://github.com/ajcampbelll/birdtrail/commit/9cd03b0922a00a61f5870f99b6de12a5aa03c97a) and [Record live BirdTrail URL and verified prototype checks](https://github.com/ajcampbelll/birdtrail/commit/da21745f248463f54537d81c878ee3afac193bd6).
 
 ### Session — November 24, 2026 — Driver: AJ
@@ -45,7 +45,7 @@ I put these entries together from the project prompts, testing, and commit histo
 | Date | What went wrong | What we tried | What finally fixed it |
 | --- | --- | --- | --- |
 | November 10, 2026 | The local browser wouldn’t open for the first test. | Ran JavaScript checks for the main interactions. | Tested the search, journal, and demo in a browser on the published site. |
-| November 15, 2026 | The files were in the repository, but there was no live website link yet. | Checked the GitHub Pages publishing settings. | Published from `main` and `/ (root)` and opened the live site to verify it. |
+| November 15, 2026 | The files were in the repository, but there was no live website link yet. | Checked the GitHub Pages publishing settings. | Published from main and / (root) and opened the live site to verify it. |
 
 ## What a real version would need
 
