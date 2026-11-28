@@ -34,7 +34,7 @@ I put these entries together from the project prompts, testing, and commit histo
 - **What worked:** The reflection was organized around the three questions, using the live site, sample reports, and GitHub Pages setup as examples.
 - **What needed fixing:** The earlier draft didn’t explain why the project has two links. This revision explains what someone sees when they open the repository and when they open the website.
 
-## Things that broke (running list)
+## Things that broke 
 
 | Date | What went wrong | What we tried | What finally fixed it |
 | --- | --- | --- | --- |
