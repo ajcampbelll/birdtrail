@@ -33,4 +33,4 @@ Publishing the exact location of a nest could attract enough visitors to disturb
 
 Ai Use : I used ChatGPT to brainstorm and organize ideas for the business case
 
-AI use: [Name the AI tools actually used on this business case and describe what they helped with.]
+
