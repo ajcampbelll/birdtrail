@@ -14,7 +14,7 @@ I put these entries together from the project prompts, testing, and commit histo
 - **Key prompt:** “i want a bird app”
 - **What worked:** The first version had searchable sample sightings, a journal saved in the browser, and a community demo that compares 5, 20, and 50 birders.
 - **What broke and how it was handled:** The local browser wouldn’t open for the first test. The JavaScript checks ran separately, and the features were tested in a browser after the site went live.
-- **Committed?** No. This version was built locally and committed during publishing.
+
 
 ### Session — November 15, 2026 — Driver: AJ
 
@@ -22,7 +22,7 @@ I put these entries together from the project prompts, testing, and commit histo
 - **Key prompt:** “please simply finish this for me following the rubric and tell me if you need anything else”
 - **What worked:** The files and project notes went onto the main branch. After publishing, the live site was tested by searching for chickadees, applying a location filter, saving and removing a sample Mallard sighting, and switching to the 50-birder demo.
 - **What broke and how it was fixed:** The repository had the files, but there was no link to use the app yet. GitHub Pages was set to publish from main and / (root). The live URL was verified and added to the log.
-- **Committed?** Yes. [Add BirdTrail prototype and project notes](https://github.com/ajcampbelll/birdtrail/commit/9cd03b0922a00a61f5870f99b6de12a5aa03c97a) and [Record live BirdTrail URL and verified prototype checks](https://github.com/ajcampbelll/birdtrail/commit/da21745f248463f54537d81c878ee3afac193bd6).
+
 
 ### Session — November 24, 2026 — Driver: AJ
 
@@ -30,7 +30,6 @@ I put these entries together from the project prompts, testing, and commit histo
 - **Key prompt:** “follow this exactly rubric for the business case and project log”
 - **What worked:** The business case headings were checked against the template, and the log was updated with details about what a real version would need.
 - **What needed fixing:** The reflection section had general directions. The three questions from the instructor’s template were added.
-- **Committed?** Yes. [Align project log with rubric and document verified work](https://github.com/ajcampbelll/birdtrail/commit/c0cbd012e07a3b4a46a087cef779d080a4d952a2).
 
 ### Session — November 27, 2026 — Driver: AJ
 
@@ -38,7 +37,6 @@ I put these entries together from the project prompts, testing, and commit histo
 - **Key prompt:** “i need you to redo the project log part for me talking about github mehcanics”
 - **What worked:** The reflection was organized around the three questions, using the live site, sample reports, and GitHub Pages setup as examples.
 - **What needed fixing:** The earlier draft didn’t explain why the project has two links. This revision explains what someone sees when they open the repository and when they open the website.
-- **Committed?** Yes. `Complete BirdTrail project log and reflection`.
 
 ## Things that broke (running list)
 
