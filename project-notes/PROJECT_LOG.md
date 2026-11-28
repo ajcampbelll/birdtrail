@@ -66,7 +66,7 @@ What surprised me was how far a short prompt could go. I asked for a bird app, a
 
 ### 2. Which parts were easy, and which were hard? Why do you think that is?
 
-The easiest part was deciding what I wanted the app to do. I wanted people to be able to look up birds around Antigonish and keep a record of what they saw. The harder part was understanding how the files on GitHub became a website. A commit saves a version of the files in the repository. GitHub Pages uses the files from the `main` branch to publish the site. The first local browser test also didn’t work, so the features were checked in a browser after publishing. The difference between the two links made more sense once the app was live. The repository shows the files and notes, and the Pages link opens the app.
+The easiest part was deciding what I wanted the app to do. I wanted people to be able to look up birds around Antigonish and keep a record of what they saw. The harder part was understanding how the files on GitHub became a website. A commit saves a version of the files in the repository. GitHub Pages uses the files from the main branch to publish the site. The first local browser test also didn’t work, so the features were checked in a browser after publishing. The difference between the two links made more sense once the app was live. The repository shows the files and notes, and the Pages link opens the app.
 
 ### 3. If a competitor had the same AI tool, how long would it take them to copy your site?
 
