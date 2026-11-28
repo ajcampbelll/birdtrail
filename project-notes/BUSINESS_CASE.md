@@ -1,27 +1,27 @@
-# BirdTrail Business Case — AJ Campbell
+# BirdTrail Business Case — AJ
 
-## The idea
+## 1. The idea
 
-Describe the first customer you would target. What makes it hard for them to choose a birdwatching spot now? What do they use today? Who would pay for BirdTrail, for what, and why?
+About 200 words. Identify a specific first customer, explain how they find a birdwatching spot today, and describe what BirdTrail does better. Say who would pay, what they would pay for, and why.
 
-## Where IT creates value
+## 2. Where IT creates value
 
-Pick one or two value-chain activities from class. What does structured sighting data change for BirdTrail and for birders? How would you measure whether that change matters?
+About 200 words. Name one or two value-chain activities from class. Explain what structured sighting reports change in each activity and how you would test whether the change matters.
 
-## Network effects
+## 3. Network effects
 
-Decide whether the demo represents one side or two. Can a person both contribute and use reports? How would a beginner benefit from more active contributors in Antigonish? Compare what the Community Demo shows at 5 and 50 birders. Where would you recruit the first users, and how would you know you had enough useful reports to expand?
+About 300 words. Identify the type of network and who participates. Explain how a new contributor changes what an existing birder can do. Compare 5 and 50 birders in the [Community Demo](https://ajcampbelll.github.io/birdtrail/#community). Explain how you would get the first useful reports and how you would decide when to expand.
 
-## Can it be copied?
+## 4. Can it be copied? (the moat question)
 
-Identify two or three possible advantages beyond the code. For each, test whether it would be valuable, rare, hard to imitate and difficult to substitute. What could a well-funded competitor copy immediately? What would take longer? What gets stronger with time and what could another service replace?
+About 450 words. Start by explaining how easily a competitor could reproduce the prototype. Choose two or three resources beyond the code. Test each for value, rarity, difficulty of imitation, and whether a substitute would work. Estimate what a well-funded competitor would need to copy each resource, how long it might take, and which advantages could get stronger over time.
 
-## Cloud and operations
+## 5. Cloud and operations
 
-Use the real-version table in the log. Which services would be SaaS, PaaS or IaaS, and why? What would birders experience if the provider went down? What choices would make a price increase easier to handle?
+About 200 words. Refer to the [real-version table in the project log](PROJECT_LOG.md#what-a-real-version-would-need). Explain which cloud services you would use, how you would classify each, how an outage would affect users, and how you would respond if a provider raised prices.
 
-## Risks and ethics
+## 6. Risks and ethics
 
-Consider how publishing an exact location could affect a sensitive species. What user data would a real BirdTrail collect, and how little data could it get by with? How would you handle misleading reports?
+About 150 words. Describe two or three concrete risks, who or what could be harmed, and a specific response to each. Consider sensitive bird locations, journal privacy, and inaccurate reports.
 
-AI use: [After writing, disclose which AI tools helped with the business case and how.]
+AI use: [Name the AI tools actually used on this business case and describe what they helped with.]
