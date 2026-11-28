@@ -11,7 +11,6 @@ I put these entries together from the project prompts, testing, and commit histo
 ### Session — November 10, 2026 — Driver: AJ
 
 - **Goal:** Start the BirdTrail prototype.
-- **Key prompt:** “i want a bird app”
 - **What worked:** The first version had searchable sample sightings, a journal saved in the browser, and a community demo that compares 5, 20, and 50 birders.
 - **What broke and how it was handled:** The local browser wouldn’t open for the first test. The JavaScript checks ran separately, and the features were tested in a browser after the site went live.
 
@@ -19,7 +18,6 @@ I put these entries together from the project prompts, testing, and commit histo
 ### Session — November 15, 2026 — Driver: AJ
 
 - **Goal:** Set up the GitHub repository, publish the app, and check that people could use it.
-- **Key prompt:** “please simply finish this for me following the rubric and tell me if you need anything else”
 - **What worked:** The files and project notes went onto the main branch. After publishing, the live site was tested by searching for chickadees, applying a location filter, saving and removing a sample Mallard sighting, and switching to the 50-birder demo.
 - **What broke and how it was fixed:** The repository had the files, but there was no link to use the app yet. GitHub Pages was set to publish from main and / (root). The live URL was verified and added to the log.
 
@@ -27,14 +25,12 @@ I put these entries together from the project prompts, testing, and commit histo
 ### Session — November 24, 2026 — Driver: AJ
 
 - **Goal:** Check the project notes against the instructor’s template.
-- **Key prompt:** “follow this exactly rubric for the business case and project log”
 - **What worked:** The business case headings were checked against the template, and the log was updated with details about what a real version would need.
 - **What needed fixing:** The reflection section had general directions. The three questions from the instructor’s template were added.
 
 ### Session — November 27, 2026 — Driver: AJ
 
 - **Goal:** Finish the reflection and make the publishing steps easier to follow.
-- **Key prompt:** “i need you to redo the project log part for me talking about github mehcanics”
 - **What worked:** The reflection was organized around the three questions, using the live site, sample reports, and GitHub Pages setup as examples.
 - **What needed fixing:** The earlier draft didn’t explain why the project has two links. This revision explains what someone sees when they open the repository and when they open the website.
 
